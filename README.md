@@ -1,4 +1,21 @@
-Viewport Exporter adds an **Image Export** section to the top of the inspector whenever you select a SubViewport node.
+<h1 align="center">
+  Viewport Exporter
+  <br>
+</h1>
+
+<h4 align="center">A simple addon to export SubViewport Renders for <a href="https://godotengine.org/" target="_blank">Godot engine 4.2+</a> that adds an Image Export section to the top of the inspector whenever you select a SubViewport node.</h4>
+
+<p align="center">
+  <a href="https://godotengine.org/">
+    <img src="https://img.shields.io/badge/GODOT-%23000000.svg?style=for-the-badge&logo=godot-engine"
+         alt="Godot">
+  </a>
+</p>
+
+<div align="center">
+  <!-- half size: use 50% -->
+  <img src="https://github.com/MARIUCHINAS/ViewportExporter/blob/main/screenshots/screenshot.webp?raw=true" alt="screenshot" width="50%">
+</div>   
 
 ## Features
 - Folder picker with a browse button (or type the path directly)
