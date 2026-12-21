@@ -27,7 +27,7 @@
 - Works with 2D and 3D content
 
 ## Usage
-1. Copy the `addons/viewport_exporter` folder into your project.
+1. Copy the `addons/ViewportExporter` folder into your project.
 2. Enable it under Project > Project Settings > Plugins.
 3. Select a SubViewport, find the Image Export section, set a folder and file name, and click Export Image.
 
