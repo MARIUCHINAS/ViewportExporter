@@ -34,4 +34,4 @@
 ## Notes
 - Needs Godot 4.2 or newer.
 - 3D content needs a Camera3D inside the SubViewport.
-- Output format is PNG (more options coming soon).
+- Output format is PNG.
